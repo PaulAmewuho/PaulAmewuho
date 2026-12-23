@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 -->
 # Hi, I'm Paul Amewuho! 👋 
 
-I am a **Level 200 IT Student at UENR** and an aspiring **Software Engineer**. I'm currently building my foundation by following a self-paced Computer Science roadmap alongside my university degree.
+An aspiring **Software Engineer**. I'm currently building my foundation by following a self-paced Computer Science roadmap alongside my university degree.
 
 ---
 
@@ -26,7 +26,7 @@ I am a **Level 200 IT Student at UENR** and an aspiring **Software Engineer**. I
 - **Web Basics:** JavaScript, HTML & CSS
 
 ### 🎯 2026 Learning Roadmap
-- 🎓 **BSc. IT @ UENR (Class of 2029)**
+- 🎓 **(Class of 2029)**
 - 🐍 **The 5-Game Sprint:** Currently learning to build 2D arcade games in Python.
 - 🏛 **OSSU:** Preparing to start the foundational OSSU curriculum.
 - 🎯 **Goal:** Building the skills necessary for a **Fullstack SWE** in year 2.
